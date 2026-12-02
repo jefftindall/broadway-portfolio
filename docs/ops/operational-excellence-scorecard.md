@@ -4,7 +4,7 @@ Living reliability posture for the Elyse Tindall portfolio. Rubric, SLOs, and ba
 
 | Field | Value |
 |-------|-------|
-| **Last reviewed** | 2026-11-01 |
+| **Last reviewed** | 2026-12-02 |
 | **Review source** | monthly-workflow (+ Azure SLI attempt) |
 | **Weighted overall** | **4.1 / 5** |
 | **Target overall** | ≥ 3.8 (after P1 alerting) |
@@ -20,10 +20,10 @@ Living reliability posture for the Elyse Tindall portfolio. Rubric, SLOs, and ba
 | Secrets & config | 0.9 | 4.0 | Strong | Env + shared KV; sync workflow; rotate-secrets | Functions need explicit secret sync | ok |
 | Observability | 1.2 | 4.2 | Strong | Per-env AI; Studio correlation + events; GA4 public; HomepageFcpMs; contact inquiry events + SLI docs | No Workbooks as code | ok |
 | Test automation | 1.1 | 4.0 | Strong | Staging smoke + journeys; homepage + materials synthetics; soft lab FCP | No unit tests; Studio E2E OOS | ok |
-| Cost & capacity | 0.7 | 4.0 | Strong | Subscription budget $38/mo (OPS-P4-001); Subscription ActualCost 2026-09: $15.70 (41.2% of $38 budget). MoM down $-12.60 (-44.6%). | Gemini/Google console budget alert still manual | ok: Subscription ActualCost 2026-09: $15.70 (41.2% of $38 budget). MoM down $-12.60 (-44.6%). Re-probe skipped: Cost Management spend probe failed: Cost Management returned 429 (rate limited); retry later. |
+| Cost & capacity | 0.7 | 4.0 | Strong | Subscription budget $38/mo (OPS-P4-001); Subscription ActualCost 2026-11: $29.60 (77.8% of $38 budget). MoM up +$2.70 (+10.2%). | Gemini/Google console budget alert still manual | ok: Subscription ActualCost 2026-11: $29.60 (77.8% of $38 budget). MoM up +$2.70 (+10.2%). |
 | Alerting & on-call | 1.1 | 4.3 | Strong | KV ALERT-* → notify/critical/watch AGs; homepage+materials Sev1; DeployFailed Sev1 (OPS-P3-003); FCP Sev3 | Optional vendor escalate-if-unacked still OPS-P3-002; operator must keep ALERT-* real | ok |
 | Resilience & DR | 0.9 | 2.0 | Thin | Git rollback; env isolation; East US 2 only | Single region; shared ACS/Turnstile coupling | ok |
-| SLOs & error budget | 0.8 | 3.8 | Solid | Field/synthetic SLIs: Materials availability avg 100% over 12 probe(s) (target 99.8% / 7d). API availability 100% / 7d (0 bad minute(s); target 99.9% ≈ 10.07999999999889 min budget). | Windows need traffic before met/missed; inquiry not yet a committed SLO | ok: App Insights returned no availability datapoints for the last 7 days (Homepage). Materials availability avg 100% over 12 probe(s) (target 99.8% / 7d). No HomepageFcpMs samples in the last 7 days (field pipeline pending deploy traffic). API availability 100% / 7d (0 bad minute(s); target 99.9% ≈ 10.07999999999889 min budget). No Studio publish UI events in the last 28 days; SLO-2 left stale. No StudioPublishToProdDurationMs samples in the last 28 days; SLO-3 left stale. No inquiry events in the last 28 days (excluding bots/validation); left stale. App Insights 2026-10: 0 contact(s), 0 Studio publish(es). GA4 2026-10: 31 session(s), 30 user(s). |
+| SLOs & error budget | 0.8 | 3.8 | Solid | Field/synthetic SLIs: Materials availability avg 100% over 12 probe(s) (target 99.8% / 7d). API availability 100% / 7d (0 bad minute(s); target 99.9% ≈ 10.07999999999889 min budget). | Windows need traffic before met/missed; inquiry not yet a committed SLO | ok: App Insights returned no availability datapoints for the last 7 days (Homepage). Materials availability avg 100% over 12 probe(s) (target 99.8% / 7d). No HomepageFcpMs samples in the last 7 days (field pipeline pending deploy traffic). API availability 100% / 7d (0 bad minute(s); target 99.9% ≈ 10.07999999999889 min budget). No Studio publish UI events in the last 28 days; SLO-2 left stale. No StudioPublishToProdDurationMs samples in the last 28 days; SLO-3 left stale. No inquiry events in the last 28 days (excluding bots/validation); left stale. App Insights 2026-11: 0 contact(s), 0 Studio publish(es). GA4 2026-11: 38 session(s), 37 user(s). |
 
 ## Committed SLOs (status this review)
 
@@ -47,39 +47,39 @@ Living reliability posture for the Elyse Tindall portfolio. Rubric, SLOs, and ba
 | Field | Value |
 |-------|-------|
 | **Budget** | $38 / month |
-| **Last month (2026-09)** | $15.70 (41.2% of budget) |
-| **Prior month (2026-08)** | $28.30 |
-| **MoM** | down $-12.60 (-44.6%) |
+| **Last month (2026-11)** | $29.60 (77.8% of budget) |
+| **Prior month (2026-10)** | $26.80 |
+| **MoM** | up +$2.70 (+10.2%) |
 | **Under budget** | yes |
 
 ## Site performance (previous month)
 
 | Field | Value |
 |-------|-------|
-| **Month** | 2026-10 |
+| **Month** | 2026-11 |
 | **Status** | ok |
-| **Visits (GA4)** | 31 sessions · 30 users |
+| **Visits (GA4)** | 38 sessions · 37 users |
 | **Contacts (App Insights)** | 0 total (0 casting · 0 lesson) |
 | **Studio publishes** | 0 |
 | **Top pages** | See list below |
-| **Note** | App Insights 2026-10: 0 contact(s), 0 Studio publish(es). GA4 2026-10: 31 session(s), 30 user(s). |
+| **Note** | App Insights 2026-11: 0 contact(s), 0 Studio publish(es). GA4 2026-11: 38 session(s), 37 user(s). |
 
-- Homepage — 8 visit(s)
-- Voice lessons — 7 visit(s)
-- Book a voice lesson — 4 visit(s)
+- Homepage — 13 visit(s)
+- Shows — 5 visit(s)
+- About — 3 visit(s)
+- Book a voice lesson — 3 visit(s)
 - News — 3 visit(s)
-- About — 2 visit(s)
-- Contact — 2 visit(s)
 - Materials (resume & headshots) — 2 visit(s)
-- For — 1 visit(s)
+- Elyse Tindall Awarded Best Female Actress at One Act Competition — 2 visit(s)
+- Elyse Tindall Moves to New York City for Musical Theatre Conservatory — 2 visit(s)
 
 ## Content freshness (casting materials)
 
 | Item | Status | Days since update | Note |
 |------|--------|-------------------|------|
-| Homepage | missed | 76 | No update in 76 days (since 2026-08-16) — content looks stale. |
-| Resume | ok | 71 | Updated 71 day(s) ago (2026-08-21). |
-| Headshot | ok | 90 | Updated 90 day(s) ago (2026-08-02). |
+| Homepage | missed | 107 | No update in 107 days (since 2026-08-16) — content looks stale. |
+| Resume | ok | 102 | Updated 102 day(s) ago (2026-08-21). |
+| Headshot | ok | 121 | Updated 121 day(s) ago (2026-08-02). |
 
 ## How this file is updated
 
