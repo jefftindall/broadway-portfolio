@@ -1,12 +1,12 @@
 {
   "$schemaComment": "SEARCH-P4-002 search signals since last run. Paths, query themes, numeric bands only. No emails/phones/secrets. No Gemini.",
   "actionId": "SEARCH-P4-002",
-  "period": "2026-10-01_2026-10-31",
-  "generatedAt": "2026-11-01T18:19:36.429Z",
+  "period": "2026-11-01_2026-12-01",
+  "generatedAt": "2026-12-02T11:40:27.464Z",
   "window": {
-    "from": "2026-10-01",
-    "toExclusive": "2026-11-01",
-    "toInclusive": "2026-10-31",
+    "from": "2026-11-01",
+    "toExclusive": "2026-12-02",
+    "toInclusive": "2026-12-01",
     "source": "since_last_run"
   },
   "castingLandersInRepo": [
@@ -72,25 +72,24 @@
     "landings": [
       {
         "path": "/",
-        "sessions": 2,
+        "sessions": 4,
         "engagementRatePct": 50,
         "label": "Homepage"
       },
       {
-        "path": "/materials",
+        "path": "/about",
         "sessions": 1,
         "engagementRatePct": 0,
-        "label": "Materials (resume & headshots)"
+        "label": "About"
       }
     ],
     "conversionsByLanding": [
       {
         "path": "/",
         "events": {
-          "file_download": 3,
-          "select_content": 3
+          "file_download": 2
         },
-        "total": 6,
+        "total": 2,
         "label": "Homepage"
       }
     ],
@@ -107,15 +106,14 @@
         "gscImpressions": 0,
         "gscClicks": 0,
         "gscCtrBand": "unknown",
-        "gaSessions": 2,
+        "gaSessions": 4,
         "events": {
-          "file_download": 3,
-          "select_content": 3
+          "file_download": 2
         }
       },
       {
-        "path": "/materials",
-        "label": "Materials (resume & headshots)",
+        "path": "/about",
+        "label": "About",
         "gscImpressions": 0,
         "gscClicks": 0,
         "gscCtrBand": "unknown",
